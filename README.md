@@ -61,6 +61,7 @@ graph TD
 
 ### 🖥 UI Overview
 #### Main Interface
+<img src="docs/screenshots/ui_interface.png" width="900">
 #### Features:
 
 * Natural language question input
@@ -76,6 +77,8 @@ graph TD
 * Downloadable artifacts
 
 #### Generated Report Output
+<img src="docs/screenshots/ui_interface_result_1.png" width="900">
+<img src="docs/screenshots/ui_interface_result_1.1.png" width="900">
 #### Includes:
 
 * Executive summary
