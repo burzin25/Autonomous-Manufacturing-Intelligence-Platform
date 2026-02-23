@@ -1,0 +1,7 @@
+openai
+openai-agents
+pydantic
+pandas
+numpy
+gradio
+python-dotenv
